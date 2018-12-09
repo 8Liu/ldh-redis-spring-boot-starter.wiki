@@ -183,3 +183,17 @@
 
 `}`
 * EnableAutoConfigurationImportSelector使用SpringFactoriesLoader.loadFactoryNames方法来扫描具有META-INF/spring.factories文件的jar包spring-boot-autoconfigure-1.3.0.x.jar里面的META-INF/spring.factories文件，给出了spring自动配置的类
+* 核心注解，以下注解的值都是实现org.springframework.context.annotation.Condition类的类
+1. @ConditionalOnBean:在容器中有指定的bean的条件下
+2. @ConditionalOnClass:在类路径下有指定的类的时候
+3. @ConditionalOnExpression: 基于spEL表达式作为判断条件
+4. @ConditionalOnJava:基于jvm版本作为判断
+5. @ConditionalOnJndi:在JNDI存在的条件下查找指定的位置
+6. @ConditionalOnMissingBean:当容器中没有指定的Bean的情况下
+7. @ConditionalOnMissingClass:当类路径下没有指定的类的条件下
+8. @ConditionalOnNotWebApplication:当项目不是web项目的条件下
+9. @ConditionalOnProperty:指定的属性是否有指定的值
+10. @ConditionalOnResource:类路径是否有指定的值
+11. @ConditionalOnSingleCandidate:当指定Bean在容器中只有一个，或者虽然有多个但是指定首选的Bean
+12. @ConditionalOnWebApplication:当项目是web项目的条件下
+
